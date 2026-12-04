@@ -12,6 +12,7 @@ My java DSA problem-solving journey with leetcode
 | [0231-power-of-two](https://github.com/SanthuOak/Dsa_java_leetcode/tree/main/0231-power-of-two/) | Easy |
 | [0258-add-digits](https://github.com/SanthuOak/Dsa_java_leetcode/tree/main/0258-add-digits/) | Easy |
 | [0263-ugly-number](https://github.com/SanthuOak/Dsa_java_leetcode/tree/main/0263-ugly-number/) | Easy |
+| [0268-missing-number](https://github.com/SanthuOak/Dsa_java_leetcode/tree/main/0268-missing-number/) | Easy |
 | [0326-power-of-three](https://github.com/SanthuOak/Dsa_java_leetcode/tree/main/0326-power-of-three/) | Easy |
 | [0342-power-of-four](https://github.com/SanthuOak/Dsa_java_leetcode/tree/main/0342-power-of-four/) | Easy |
 | [0507-perfect-number](https://github.com/SanthuOak/Dsa_java_leetcode/tree/main/0507-perfect-number/) | Easy |
@@ -25,6 +26,7 @@ My java DSA problem-solving journey with leetcode
 | ------- | ------- |
 | [0012-integer-to-roman](https://github.com/SanthuOak/Dsa_java_leetcode/tree/main/0012-integer-to-roman/) | Medium |
 | [0202-happy-number](https://github.com/SanthuOak/Dsa_java_leetcode/tree/main/0202-happy-number/) | Easy |
+| [0268-missing-number](https://github.com/SanthuOak/Dsa_java_leetcode/tree/main/0268-missing-number/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -62,11 +64,13 @@ My java DSA problem-solving journey with leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0231-power-of-two](https://github.com/SanthuOak/Dsa_java_leetcode/tree/main/0231-power-of-two/) | Easy |
+| [0268-missing-number](https://github.com/SanthuOak/Dsa_java_leetcode/tree/main/0268-missing-number/) | Easy |
 | [0342-power-of-four](https://github.com/SanthuOak/Dsa_java_leetcode/tree/main/0342-power-of-four/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/SanthuOak/Dsa_java_leetcode/tree/main/0069-sqrtx/) | Easy |
+| [0268-missing-number](https://github.com/SanthuOak/Dsa_java_leetcode/tree/main/0268-missing-number/) | Easy |
 ## Newton's Method
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -75,4 +79,12 @@ My java DSA problem-solving journey with leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0012-integer-to-roman](https://github.com/SanthuOak/Dsa_java_leetcode/tree/main/0012-integer-to-roman/) | Medium |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/SanthuOak/Dsa_java_leetcode/tree/main/0268-missing-number/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/SanthuOak/Dsa_java_leetcode/tree/main/0268-missing-number/) | Easy |
 <!---LeetCode Topics End-->
