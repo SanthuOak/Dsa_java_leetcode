@@ -83,8 +83,13 @@ My java DSA problem-solving journey with leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/SanthuOak/Dsa_java_leetcode/tree/main/0268-missing-number/) | Easy |
+| [1480-running-sum-of-1d-array](https://github.com/SanthuOak/Dsa_java_leetcode/tree/main/1480-running-sum-of-1d-array/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/SanthuOak/Dsa_java_leetcode/tree/main/0268-missing-number/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1480-running-sum-of-1d-array](https://github.com/SanthuOak/Dsa_java_leetcode/tree/main/1480-running-sum-of-1d-array/) | Easy |
 <!---LeetCode Topics End-->
